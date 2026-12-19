@@ -1,0 +1,22 @@
+
+# Private configuration
+config/
+
+# Uploaded documents
+private_uploads/
+uploads/
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+create_password.php
